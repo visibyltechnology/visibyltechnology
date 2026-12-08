@@ -137,10 +137,10 @@ export default function Footer() {
                   </svg>
                 </div>
                 <a
-                  href="mailto:contact@visibyl.biz"
+                  href="mailto:contact@visibyltechnologies.biz"
                   className="hover:text-white transition-colors duration-300"
                 >
-                  contact@visibyl.biz
+                  contact@visibyltechnologies.biz
                 </a>
               </li>
               <li className="flex items-center gap-3 group">
