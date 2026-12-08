@@ -122,7 +122,7 @@ export async function POST(request: Request) {
       return Response.json({ error: "Please check the form fields and try again." }, { status: 400 });
     }
 
-    const host = process.env.ZOHO_SMTP_HOST || "smtp.zoho.com";
+    const host = process.env.ZOHO_SMTP_HOST || "smtppro.zoho.com";
     const port = Number(process.env.ZOHO_SMTP_PORT || 465);
     const socket = connect({ host, port, servername: host });
     socket.setTimeout(15000);
