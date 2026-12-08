@@ -1,5 +1,4 @@
 import CorporatePage from "@/components/CorporatePage";
-import ContactForm from "@/components/ContactForm";
 
 const contact = [
   {
@@ -43,7 +42,6 @@ export default function ContactPage() {
         cta="Message us on WhatsApp"
         ctaText="Email contact@visibyltechnologies.biz, visit us at Office 10, B’s Plaza, Ologuneru Road, Eleyele, Ibadan, Oyo State, Nigeria, or message our team on WhatsApp."
       />
-      <ContactForm />
     </>
   );
 }
