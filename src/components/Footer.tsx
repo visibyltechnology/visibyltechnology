@@ -90,7 +90,7 @@ export default function Footer() {
               title="Ecosystem"
               links={[
                 { label: "All Products", href: "/products" },
-                { label: "Visbuy", href: "/products/visbuy" },
+                { label: "VISBUY Online Shop", href: "https://shop.visibyltechnologies.biz" },
                 { label: "Visara", href: "/products/visara" },
                 { label: "VisPlay", href: "/products/visplay" },
                 { label: "Business Systems", href: "/products/business-management-system" },
