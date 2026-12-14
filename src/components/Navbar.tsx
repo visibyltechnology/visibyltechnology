@@ -11,6 +11,7 @@ const NAV_LINKS: { href: string; label: string; badge?: string; isDesktopOnly?: 
   { href: "/about", label: "About" },
   { href: "/#solutions", label: "Solutions", isDesktopOnly: true },
   { href: "/products", label: "Products" },
+  { href: "https://shop.visibyltechnologies.biz", label: "Online Shop" },
   { href: "/services", label: "Services" },
   { href: "/portfolio", label: "Portfolio" },
   { href: "/news", label: "Blog" },
@@ -158,7 +159,7 @@ export default function Navbar() {
           
           {/* Mobile Marketplace Icon Button (Hidden on Desktop) */}
           <Link
-            href="/coming-soon"
+            href="https://shop.visibyltechnologies.biz"
             className="md:hidden relative p-2 rounded-xl border border-slate-200/80 bg-white hover:bg-[var(--v-blue)]/5 text-slate-700 hover:text-[var(--v-blue)] transition-all duration-200 group shadow-2xs"
             aria-label="Shop on our Marketplace"
             title="Shop on our Marketplace"
