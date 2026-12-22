@@ -33,7 +33,8 @@ export default function PortfolioPage() {
   return <CorporatePage
     eyebrow="Our work · Live projects"
     title="Real projects. Live websites. Digital experiences built to work."
-    intro="Explore live websites and business platforms delivered by Visibyl Technologies across commerce, automotive, education, energy and business services. Open each project to see it in action."
+    intro=""
+    compactHero
     cards={projects.map((project) => ({ ...project }))}
     cta="Build your project with us"
     ctaText="Need a website, online store or custom business system? Tell us what you want to achieve and our team will help you plan the right solution."
